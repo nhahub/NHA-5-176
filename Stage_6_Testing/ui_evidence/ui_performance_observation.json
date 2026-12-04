@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-04",
+  "device": "local Windows CPU (exact hardware not recorded)",
+  "trials_reported": 10,
+  "measurement_method": "user-reported approximate observation, warm application, upload to displayed results and Grad-CAM",
+  "reported_duration": "about one second or less per run",
+  "individual_seconds": null,
+  "median_seconds": null,
+  "p95_seconds": null,
+  "target_seconds": 5,
+  "status": "provisional pass; formal percentile measurement pending"
+}

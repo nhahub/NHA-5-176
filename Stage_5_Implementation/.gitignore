@@ -1,0 +1,14 @@
+# Local environments and generated caches
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+# Keep reproducible manifests; raw research images must be acquired separately
+data/*
+!data/manifests/
+# Do not ignore artifacts, reports or model checkpoints: Git LFS handles weights.

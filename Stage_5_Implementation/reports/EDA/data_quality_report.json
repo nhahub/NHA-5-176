@@ -1,0 +1,6 @@
+{
+    "total_images": 10015,
+    "total_classes": 7,
+    "unique_lesions": 7470,
+    "data_leakage": 0
+}

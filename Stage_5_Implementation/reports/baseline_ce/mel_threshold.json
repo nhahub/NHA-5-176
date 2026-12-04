@@ -1,0 +1,10 @@
+{
+  "threshold": 0.2690984308719635,
+  "precision": 0.4076086956521739,
+  "recall": 0.5067567567567568,
+  "target_met": false,
+  "precision_floor": 0.4,
+  "recall_target": 0.8,
+  "low_confidence_threshold": 0.34101635217666626,
+  "low_confidence_method": "10th percentile of validation maximum softmax score; uncertainty flag only, NOT OOD validation"
+}

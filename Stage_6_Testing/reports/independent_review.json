@@ -1,0 +1,23 @@
+{
+  "prediction_rows": 1452,
+  "unique_test_images": 1452,
+  "test_lesions": 1067,
+  "split_identity_match": true,
+  "overlapping_lesions": 0,
+  "probabilities_finite": true,
+  "max_probability_sum_error": 2.7618943954088593e-07,
+  "argmax_matches": true,
+  "threshold_matches": true,
+  "accuracy_recomputed": 0.8429752066115702,
+  "balanced_accuracy_recomputed": 0.7179720071073454,
+  "macro_f1_recomputed": 0.7090679386115734,
+  "mel_alert_precision_recomputed": 0.549407114624506,
+  "mel_alert_recall_recomputed": 0.7722222222222223,
+  "confusion_matrix_matches": true,
+  "frozen_hashes_match": {
+    "checkpoint_sha256": true,
+    "split_sha256": true,
+    "threshold_sha256": true
+  },
+  "scope": "Recomputed from saved predictions; no new model inference or UI testing."
+}

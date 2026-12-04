@@ -1,0 +1,22 @@
+{
+    "project": "DermaVision",
+    "stage": "Stage 5 - Implementation",
+    "dataset": "HAM10000",
+    "total_images": 10015,
+    "number_of_classes": 7,
+    "split_sha256": "c03aae3ee18156b9fb703448dd7091e458ed53a628ba1530e882bb8bad5700b3",
+    "experiments": 6,
+    "selected_model": "efficientnet_ce",
+    "validation_macro_f1": 0.7307043916444675,
+    "validation_balanced_accuracy": 0.723980976741205,
+    "validation_mel_recall": 0.668918918918919,
+    "validation_mel_precision": 0.4090909090909091,
+    "mel_threshold": 0.13672097027301788,
+    "mel_target_met": false,
+    "gradcam_count": 10,
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "test_set_status": "Reserved for Stage 6",
+    "application_status": "Requires UI verification",
+    "generated_at": "2026-11-28T16:43:03.521725"
+}

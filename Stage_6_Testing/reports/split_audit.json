@@ -1,0 +1,49 @@
+{
+  "images": {
+    "test": 1452,
+    "train": 7126,
+    "val": 1437
+  },
+  "lesions": {
+    "test": 1067,
+    "train": 5336,
+    "val": 1067
+  },
+  "classes": {
+    "akiec": {
+      "test": 39,
+      "train": 237,
+      "val": 51
+    },
+    "bcc": {
+      "test": 77,
+      "train": 349,
+      "val": 88
+    },
+    "bkl": {
+      "test": 152,
+      "train": 793,
+      "val": 154
+    },
+    "df": {
+      "test": 13,
+      "train": 90,
+      "val": 12
+    },
+    "mel": {
+      "test": 180,
+      "train": 785,
+      "val": 148
+    },
+    "nv": {
+      "test": 975,
+      "train": 4771,
+      "val": 959
+    },
+    "vasc": {
+      "test": 16,
+      "train": 101,
+      "val": 25
+    }
+  }
+}

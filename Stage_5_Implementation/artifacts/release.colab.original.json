@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "model_name": "efficientnet_b0",
+  "checkpoint": "/content/drive/MyDrive/DermaVision/artifacts/efficientnet_ce/best.pt",
+  "checkpoint_sha256": "1bd51368617bd9d21f5a1fe5b19e8649e01022fc3796eb084b328bcb38e8cb46",
+  "class_order": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "image_size": 224,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "mel_threshold": 0.13672097027301788,
+  "mel_target_met_on_validation": false,
+  "low_confidence_threshold": 0.6534783840179443
+}

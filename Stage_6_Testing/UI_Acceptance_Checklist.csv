@@ -1,0 +1,11 @@
+﻿id,test,expected,actual,status,evidence
+UI-01,Launch application,Research-only and dermoscopy-only warnings visible,"Light interface, EfficientNet-B0 release 1.0, CPU; both warnings visible",PASS,ui_evidence/01_launch_and_warnings.png
+UI-02,Upload public dermoscopy JPEG,"Image renders, seven probabilities and model version shown",Dermoscopy sample renders; seven scores displayed; source filename/format not independently recorded,PASS_WITH_LIMITATION,ui_evidence/02_prediction_table.png; user workflow
+UI-03,Upload public dermoscopy PNG,"Valid image accepted, probabilities sum approximately to one",Seven scores observed on prior sample; separate PNG run not documented,PENDING,
+UI-04,Upload corrupt or empty file,Clear rejection; no traceback,User confirmed corrupted-image rejection; empty-file case not separately recorded,PASS_REPORTED,User confirmation in test session
+UI-05,Upload unsupported extension,Rejected by uploader or validation,PDF rejected: application/pdf files are not allowed,PASS,ui_evidence/05_pdf_rejection.png
+UI-06,Upload synthetic file larger than 10 MB,Rejected without inference,10 MB limit displayed; user confirmed oversized-file rejection,PASS_REPORTED,ui_evidence/01_launch_and_warnings.png; user confirmation
+UI-07,Inspect Grad-CAM on public example,Heatmap displayed and labeled qualitative,Original and heatmap displayed side by side with qualitative-only title; source image not republished,PASS,Screenshot reviewed in test session; not copied to public package
+UI-08,Use synthetic out-of-domain image,Scope warning remains visible; no OOD certification,Scope warning visible at launch; separate synthetic OOD upload not recorded,PENDING,ui_evidence/01_launch_and_warnings.png
+UI-09,Inspect files and logs after demo runs,No persistent uploads or identifying data; document checks,"Before/after find + diff showed no changed file-name list within Stage 5; logs, temp files and memory not audited",PARTIAL,ui_evidence/local_privacy_check.txt
+UI-10,Record 10 warm end-to-end runs on named device,Median and p95 full UI latency recorded against 5-second target,User reported all 10 runs within about one second on local CPU; no individual measured timings or exact hardware recorded,PROVISIONAL_PASS,ui_evidence/ui_performance_observation.json

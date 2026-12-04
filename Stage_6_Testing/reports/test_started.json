@@ -1,0 +1,32 @@
+{
+  "freeze": {
+    "checkpoint_sha256": "1bd51368617bd9d21f5a1fe5b19e8649e01022fc3796eb084b328bcb38e8cb46",
+    "split_sha256": "c03aae3ee18156b9fb703448dd7091e458ed53a628ba1530e882bb8bad5700b3",
+    "threshold_sha256": "f836b67962492924e8ef151f85e828fae287e2ad250fac1976d79e96ef50e71a",
+    "mel_threshold": 0.13672097027301788,
+    "model": "efficientnet_b0",
+    "class_order": [
+      "akiec",
+      "bcc",
+      "bkl",
+      "df",
+      "mel",
+      "nv",
+      "vasc"
+    ],
+    "image_size": 224,
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "status": "completed"
+}

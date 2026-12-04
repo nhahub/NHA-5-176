@@ -1,0 +1,6 @@
+Scope: Stage_5_Implementation directory only.
+User ran these commands before and after an upload/removal/refresh test:
+find . -type f | sort > /tmp/derma_before.txt
+find . -type f | sort > /tmp/derma_after.txt
+diff /tmp/derma_before.txt /tmp/derma_after.txt
+Observed screenshot: diff returned no output. This checks file names, not file contents, transient files, memory or external logs. Personal shell prompt omitted.

@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "dermavision-stage5"
+version = "0.1.0"
+description = "Research-only HAM10000 seven-class demo and training pipeline"
+requires-python = ">=3.10"
+[tool.setuptools.packages.find]
+where = ["src"]

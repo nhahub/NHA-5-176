@@ -1,0 +1,11 @@
+test,status,detail
+Valid PNG,PASS,
+Valid JPEG,PASS,
+Empty input,PASS,
+Corrupt input,PASS,
+Unsupported extension,PASS,
+Oversized payload,PASS,
+Too-small dimensions,PASS,
+Truncated PNG,PASS,
+Seven finite probabilities,PASS,
+Grad-CAM finite heatmap,PASS,

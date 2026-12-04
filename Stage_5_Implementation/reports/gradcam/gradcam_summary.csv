@@ -1,0 +1,11 @@
+image_id,actual,predicted,status,heatmap
+ISIC_0032625,nv,nv,correct,correct_ISIC_0032625.png
+ISIC_0026648,nv,nv,correct,correct_ISIC_0026648.png
+ISIC_0028910,nv,nv,correct,correct_ISIC_0028910.png
+ISIC_0028361,mel,mel,correct,correct_ISIC_0028361.png
+ISIC_0029399,nv,nv,correct,correct_ISIC_0029399.png
+ISIC_0027930,akiec,nv,incorrect,incorrect_ISIC_0027930.png
+ISIC_0031989,bkl,akiec,incorrect,incorrect_ISIC_0031989.png
+ISIC_0031844,mel,nv,incorrect,incorrect_ISIC_0031844.png
+ISIC_0033289,nv,mel,incorrect,incorrect_ISIC_0033289.png
+ISIC_0029405,nv,bcc,incorrect,incorrect_ISIC_0029405.png
